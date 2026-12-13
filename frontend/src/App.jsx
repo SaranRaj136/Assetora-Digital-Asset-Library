@@ -1,9 +1,7 @@
 
 import { useEffect, useState } from 'react';
 import './App.css';
-
-const API = 'http://localhost:5000/api/assets';
-
+const API = 'https://assetora-digital-asset-library.onrender.com/api/assets';
 function App() {
   const [assets, setAssets] = useState([]);
   const [loading, setLoading] = useState(true);

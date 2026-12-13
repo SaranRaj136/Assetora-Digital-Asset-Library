@@ -105,6 +105,6 @@ app.delete('/api/assets/:id', (req, res) => {
   res.json({ message: 'Asset deleted successfully' });
 });
 
-app.listen(5000, () => {
-  console.log('Assetora API running on port 5000');
+app.listen(process.env.PORT || 5000, () => {
+  console.log('Assetora API running');
 });
